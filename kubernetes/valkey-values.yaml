@@ -1,0 +1,12 @@
+# Values for the official Valkey Helm chart (valkey-io/valkey-helm).
+# Create the password secret first; see docs/self-host-kubernetes.md.
+auth:
+  enabled: true
+  usersExistingSecret: valkey-users
+  aclUsers:
+    default:
+      permissions: "~* &* +@all"
+
+persistence:
+  enabled: true
+  size: 1Gi
